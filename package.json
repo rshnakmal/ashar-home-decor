@@ -1,0 +1,14 @@
+{
+  "name": "ashar-home-decor",
+  "version": "1.0.0",
+  "scripts": {
+    "client": "cd client && npm run dev",
+    "server": "cd server && npm run dev",
+    "admin": "cd admin && npm run dev",
+    "install:all": "cd client && npm install && cd ../server && npm install && cd ../admin && npm install",
+    "dev": "concurrently \"npm run client\" \"npm run server\" \"npm run admin\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.1"
+  }
+}

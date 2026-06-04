@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p \"c:\\\\Users\\\\Ajwa\\\\Documents\\\\Ashar\\\\client\\\\src\\\\components\" \"c:\\\\Users\\\\Ajwa\\\\Documents\\\\Ashar\\\\client\\\\src\\\\pages\" \"c:\\\\Users\\\\Ajwa\\\\Documents\\\\Ashar\\\\client\\\\public\" \"c:\\\\Users\\\\Ajwa\\\\Documents\\\\Ashar\\\\server\\\\models\" \"c:\\\\Users\\\\Ajwa\\\\Documents\\\\Ashar\\\\server\\\\routes\")",
+      "Bash(Get-ChildItem -Path \"c:\\\\Users\\\\Ajwa\\\\Documents\\\\Ashar\" -Recurse -Directory)",
+      "Bash(Select-Object FullName)",
+      "Bash(npm install *)",
+      "Bash(python -c \"import sys,json; print\\(json.load\\(sys.stdin\\)['token']\\)\")"
+    ],
+    "additionalDirectories": [
+      "c:\\Users\\Ajwa\\Documents\\Ashar\\client\\src"
+    ]
+  }
+}

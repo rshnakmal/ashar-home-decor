@@ -1,0 +1,9 @@
+node_modules/
+client/node_modules/
+server/node_modules/
+admin/node_modules/
+client/dist/
+admin/dist/
+server/.env
+admin/.env
+.env
